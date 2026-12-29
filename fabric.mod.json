@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "anti",
+  "version": "1.0.0",
+  "name": "Anti",
+  "environment": "*",
+  "entrypoints": { "main": ["anti.Anti"] },
+  "depends": { "minecraft": "1.21.11", "fabric-api": "*", "java": ">=21" }
+}
